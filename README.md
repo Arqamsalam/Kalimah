@@ -18,10 +18,10 @@ else on the site, it says where. A verb's card also carries its full **ṣarf
 prohibition, place/time and instrument — with the form you tapped marked
 "this word".
 
-Currently **53 surahs, 1,350 words, 1,129 verses, 7,016 words of Qur'an text** —
-every surah from Al-Ḥāqqah (69) to An-Nās (114), plus Al-Wāqiʿah (56), Al-Ḥadīd (57),
-Al-Mujādilah (58), Al-Ḥashr (59), Al-Mumtaḥanah (60), Aṣ-Ṣaff (61) and At-Taghābun (64).
-Al-Ḥadīd and Al-Mujādilah are the newest; a new surah's Qur'an text and grammar are
+Currently **54 surahs, 1,408 words, 1,207 verses, 7,367 words of Qur'an text** —
+every surah from Al-Ḥāqqah (69) to An-Nās (114), plus Ar-Raḥmān (55), Al-Wāqiʿah (56),
+Al-Ḥadīd (57), Al-Mujādilah (58), Al-Ḥashr (59), Al-Mumtaḥanah (60), Aṣ-Ṣaff (61) and
+At-Taghābun (64). Ar-Raḥmān is the newest; a new surah's Qur'an text and grammar are
 fetched by the publish workflow the first time it runs with it.
 The home screen lists each surah under the juz it begins in, so a guide from any
 part of the Qur'an finds its own place.
