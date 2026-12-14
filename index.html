@@ -1290,7 +1290,7 @@ button.stat b{color:var(--gold)}
 
 <script src="data/verses.js?v=83ee6bfc"></script>
 <script src="data/morph.js?v=845cbf05"></script>
-<script src="data/surahs.js?v=68fa2466"></script>
+<script src="data/surahs.js?v=1048b897"></script>
 <script src="data/sarf.js?v=e31718f7"></script>
 <script>
 
@@ -1344,6 +1344,8 @@ function skeleton(s){
   return String(s || "")
     .replace(/ىٰ/g, "ا")   // alef maqsura + dagger alef = one long ā
     .replace(/ٰ/g, "ا")          // dagger alef on its own = long ā
+    .replace(/(ِ?)ـ([ً-ْ]*)ٔ/g, (m, before, marks) =>   // Uthmani hamza on a stretch: يُسْـَٔلُ, مُتَّكِـِٔينَ
+      before || /[ٍِ]/.test(marks) ? "ي" : "ا")   // stands for the seat modern spelling gives it (ئ or أ/ؤ)
     .replace(/[ً-ٟۖ-ۭـٓ-ٕ]/g, "")  // marks, tatweel
     .replace(/[آأإٱؤ]/g, "ا")            // hamza carriers -> alef
     .replace(/ئ/g, "ي")          // hamza on ya -> ya
