@@ -41,7 +41,7 @@
 
 **1. الرَّحْمَٰنُ — *ar-Raḥmān*** · v.1
 - **Root feelings:** *raḥmah* — ⭐⭐⭐ the "**WOMB / mercy**" family — ⭐ ***raḥim* = the WOMB** (the place where a tiny life is held, fed and protected before it can do anything for itself); ⭐ ***raḥmah* = MERCY**; ⭐ ***ar-Raḥmān* = the Most Merciful (mercy that is vast, overflowing, for ALL)**; ⭐ ***ar-Raḥīm* = the Especially Merciful (mercy that reaches and stays)**; ⭐ ***arḥām* = kinship ties** (people of one womb); ⭐ ***tarāḥum* = mutual compassion**.
-- **Here it means:** "**The Most Merciful —**" (a whole verse, then: "**…taught the Qurʾān.**")
+- **Here it means:** "**The Most Merciful.**" (a whole verse by itself; the next verse goes on: "**…taught the Qurʾān.**")
 - **Word magic:** ⭐⭐⭐ **A ONE-WORD VERSE — a Name standing alone.** ⭐ **No verb, no "In the name of…", no oath — just *AR-RAḤMĀN*, like a title written above the whole surah.** ⭐ **Everything that follows — sun, sea, pearls, gardens — is the CV of the Most Merciful.** ⭐ **(The surah has one other one-word verse: *mudhāmmatān*, v.64.)**
   ⭐⭐⭐ **The pattern *faʿlān*** — ⭐ **the shape of FULLNESS, of something brimming at this very moment** (⭐ ***ghaḍbān* = FURIOUS**, ⭐ ***ʿaṭshān* = PARCHED**, ⭐ ***jawʿān* = STARVING**) — ⭐ **so *Raḥmān* = mercy at its fullest, overflowing.** ⭐ ***Raḥīm* (*faʿīl*) = mercy as a lasting quality that reaches you personally.** ⭐ **Fātiḥah 1:3 puts them side by side: *ar-Raḥmāni'r-Raḥīm*.**
   ⭐⭐ **A Name the Quraysh objected to:** ⭐ **Furqān 25:60 — "*Prostrate to ar-Raḥmān!*" — they said: "*wa ma'r-Raḥmān?*" — "And what is *ar-Raḥmān*?"** ⭐ **Isrāʾ 17:110 — *quli'dʿu'llāha awi'dʿu'r-Raḥmān* — "call Him Allah or call Him ar-Raḥmān."** ⭐ **This surah is the answer: "Who is *ar-Raḥmān*? — the One who taught the Qurʾān, created you, taught you to speak…"**
@@ -60,7 +60,7 @@
 - **Why this exact word:** *ʿallama* — ⭐ **mercy shown as EDUCATION: the Raḥmān is first of all a Teacher.**
 - 🧠 **Never forget:** ⭐⭐⭐ **FIRST favour = the QURʾĀN — named before creating the human (rank, not time).** ⭐⭐ ***ʿALLAMA* = TAUGHT (Form II) — ʿAlaq 96:4–5 *ʿallama bi'l-qalam*.** ⭐⭐ **WHOM? left open — everyone.** ⭐ **Answers 16:103 "only a human teaches him."** ⭐ ***ʿAlāmah* = MARK; *muʿallim* = TEACHER.**
 
-**3. خَلَقَ الْإِنسَانَ — *khalaqa'l-insān*** · v.3
+**3. خَلَقَ / الْإِنسَانَ — *khalaqa / al-insān*** · v.3
 - **Root feelings:** *khalaqa* — ⭐ the "**MEASURING / shaping**" family — *khalaqa* = to CREATE (originally: to measure and shape leather before cutting); ⭐ ***khalq* = creation**; ⭐ ***khuluq* = CHARACTER** (your inner "shape" — ⭐ Qalam 68:4 *la-ʿalā khuluqin ʿaẓīm*!); ⭐ ***akhlāq* = MANNERS / ethics**. *insān* — ⭐ the "**FAMILIARITY / sociable**" family — *anisa* = to be friendly, at ease with; ⭐ ***uns* = INTIMACY / companionship**; ⭐ ***insān* = the HUMAN** (the sociable one — also linked by some to *nasiya* = to FORGET!); ⭐ ***ins* = humankind (v.33, 39)**; ⭐ ***istiʾnās* = seeking familiarity**.
 - **Here it means:** "**He created the human being,**"
 - **Word magic:** ⭐⭐⭐ **THREE TINY VERSES, TWO WORDS EACH — v.2, 3, 4 — a staircase:** ⭐ ***ʿallama'l-Qurʾān*** (He taught the message) → ⭐ ***khalaqa'l-insān*** (He made the student) → ⭐ ***ʿallamahu'l-bayān*** (He gave the student SPEECH to carry the message). ⭐ **No "and" between them (*faṣl*) — each line lands on its own, like three drum beats.**
@@ -85,7 +85,7 @@
 
 ## §2 — The Balance (v.5–13)
 
-**5. الشَّمْسُ وَالْقَمَرُ بِحُسْبَانٍ — *ash-shamsu wa'l-qamaru bi-ḥusbān*** · v.5
+**5. الشَّمْسُ / وَالْقَمَرُ / بِحُسْبَانٍ — *ash-shamsu / wa'l-qamaru / bi-ḥusbān*** · v.5
 - **Root feelings:** *shams* — ⭐ **the SUN** (⭐ **Sūrat ash-Shams, 91**; ⭐ ***shamsiyyah* = an UMBRELLA / sunshade**!). *qamar* — ⭐ **the MOON** (⭐ ***qamarī* = LUNAR** — the Hijrī calendar is *qamarī*!). *ḥusbān* — ⭐⭐ the "**COUNTING / reckoning**" family — *ḥasaba* = to COUNT; ⭐ ***ḥisāb* = an ACCOUNT, the Reckoning**; ⭐ ***ḥāsūb* = a COMPUTER**!; ⭐ ***muḥāsib* = an ACCOUNTANT**; ⭐ ***ḥusbān* = an exact CALCULATION** (the *-ān* makes it big and precise); ⭐ ***ḥasib* = to THINK / suppose** (counting it in your head).
 - **Here it means:** "**The sun and the moon run to a precise calculation.**"
 - **Word magic:** ⭐⭐⭐ **NO VERB AT ALL** — ⭐ **just "the sun and the moon — by reckoning"** — ⭐ **the sentence is as still and exact as the orbits it describes.** ⭐ **Each moves on a timetable you can set your clock by — sunrise tables, prayer times, eclipses predicted centuries ahead, the Hijrī month starting with the new crescent.**
@@ -95,7 +95,7 @@
 - **Why this exact word:** *ḥusbān* — ⭐ **not just "moving" — moving by EXACT calculation: the mercy of a universe you can predict.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***ḤUSBĀN* = EXACT CALCULATION — sun and moon on a timetable.** ⭐⭐ **No verb — the sentence is as still as the orbit.** ⭐⭐ ***Ḥāsūb* = COMPUTER, *ḥisāb* = account / the Reckoning.** ⭐ **Anʿām 6:96.**
 
-**6. وَالنَّجْمُ وَالشَّجَرُ يَسْجُدَانِ — *wa'n-najmu wa'sh-shajaru yasjudān*** · v.6
+**6. وَالنَّجْمُ / وَالشَّجَرُ / يَسْجُدَانِ — *wa'n-najmu / wa'sh-shajaru / yasjudān*** · v.6
 - **Root feelings:** *najm* — ⭐⭐ the "**APPEARING / sprouting**" family — *najama* = to APPEAR, to come out; ⭐ ***najm* = a STAR** (it appears in the sky) — ⭐ **AND a plant WITHOUT a trunk** (it pops out of the ground: grass, creepers); ⭐ ***nujūm* = stars**; ⭐ ***munajjim* = an ASTROLOGER**; ⭐ ***tanjīm* = paying in INSTALMENTS** (the Qurʾān was revealed *munajjaman* — in instalments!). *shajar* — ⭐ **TREES** (plants WITH a trunk; ⭐ ***shajarah* = a tree** — ⭐ ***shajara* = to quarrel** — branches tangling!). *yasjudān* — ⭐ the "**BOWING to the ground**" family — *sajada* = to PROSTRATE; ⭐ ***sujūd* = prostration**; ⭐ ***masjid* = MOSQUE** (the place of prostration); ⭐ ***sajjādah* = a PRAYER MAT**.
 - **Here it means:** "**And the stars (or: the trunkless plants) and the trees bow down (to Him).**"
 - **Word magic:** ⭐⭐⭐ ***AN-NAJM* — TWO meanings, both beautiful:** ⭐ **(1) the STAR — then the verse runs: sun & moon (v.5) → star & tree = sky and earth bowing together;** ⭐ **(2) the TRUNKLESS PLANT (Ibn ʿAbbās and others) — then it's a perfect PAIR: plants that hug the ground (*najm*) and plants that stand on a trunk (*shajar*) — low and tall, both in *sujūd*.** ⭐ **The grass is already on its face; the tree bows with its shadow.**
@@ -153,7 +153,7 @@
 - **Why this exact word:** *akmām* — ⭐ **one tiny detail — the SHEATH — shows the care: mercy even in the packaging.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***AKMĀM* = SHEATHS — the palm's fruit born in a SLEEVE (*kumm* = sleeve!).** ⭐⭐ ***FĀKIHAH* = fruit for DELIGHT — *fukāhah* = a JOKE.** ⭐ **Fuṣṣilat 41:47 *akmāmihā*.** ⭐ ***Kimāmah* = face MASK.**
 
-**12. وَالْحَبُّ ذُو الْعَصْفِ وَالرَّيْحَانُ — *wa'l-ḥabbu dhu'l-ʿaṣfi wa'r-rayḥān*** · v.12
+**12. وَالْحَبُّ / الْعَصْفِ / وَالرَّيْحَانُ — *wa'l-ḥabbu / al-ʿaṣfi / wa'r-rayḥān*** · v.12
 - **Root feelings:** *ḥabb* — ⭐ the "**SEED / grain**" family — ⭐ ***ḥabbah* = a GRAIN, a seed — and a PILL!**; ⭐ ***ḥubb* = LOVE** (same letters — love is the seed of the heart!); ⭐ ***ḥabīb* = beloved**. *ʿaṣf* — ⭐⭐ the "**BLOWING AWAY**" family — ⭐ ***ʿaṣf* = the LEAVES and STRAW of the grain stalk** (the husk the wind blows away — used as animal FODDER); ⭐ ***ʿāṣifah* = a STORM**; ⭐ ***ʿaṣafa* = (wind) blew hard**; ⭐ ***al-ʿaṣf adh-dhihnī* = BRAINSTORMING**! *rayḥān* — ⭐⭐ the "**WIND / breath / fragrance**" family — *rāḥa* = to be at ease; ⭐ ***rīḥ* = WIND**; ⭐ ***rūḥ* = SPIRIT**; ⭐ ***rāʾiḥah* = a SMELL**; ⭐ ***rāḥah* = REST**; ⭐ ***rayḥān* = a FRAGRANT plant — BASIL** (modern Arabic *rayḥān* = basil!).
 - **Here it means:** "**…and grain with its husk and straw, and fragrant plants.**"
 - **Word magic:** ⭐⭐⭐ **ONE PLANT, THREE GIFTS — for three different mouths:** ⭐ ***al-ḥabb*** — the GRAIN (food for YOU) → ⭐ ***dhu'l-ʿaṣf*** — the STRAW and leaves (food for your ANIMALS) → ⭐ ***ar-rayḥān*** — the FRAGRANCE (food for your SOUL). ⭐ **Nothing wasted: even the part the wind blows away is someone's meal.**
@@ -178,7 +178,7 @@
 ---
 ## §3 — Clay, Fire, Two Easts and Two Seas (v.14–25)
 
-**14. مِن صَلْصَالٍ كَالْفَخَّارِ — *min ṣalṣālin ka'l-fakhkhār*** · v.14
+**14. صَلْصَالٍ / كَالْفَخَّارِ — *ṣalṣālin / ka'l-fakhkhār*** · v.14
 - **Root feelings:** *ṣalṣāl* — ⭐⭐⭐ the "**CLINKING / ringing**" family — *ṣalla* = to make a dry ringing sound; ⭐ ***ṣalṣala* = to CLINK, to rattle** (the doubled letters *ṣal-ṣal* sound like what they mean!); ⭐ ***ṣalṣāl* = DRY CLAY that RINGS when you tap it**; ⭐ ***ṣalṣalah* = a CHAIN of events / a SERIES** (links clinking together!). *fakhkhār* — ⭐⭐ **POTTERY / baked clay** (⭐ ***fakhkhār* in modern Arabic = CERAMICS, earthenware**); ⭐ **the Quranic Arabic Corpus files it under *f-kh-r* — the letters of ⭐ *fakhr* = BOASTING, PRIDE** (⭐ ***fakhūr* = a boaster, Ḥadīd 57:23**; ⭐ ***tafākhur* = showing off, Ḥadīd 57:20**).
 - **Here it means:** "**He created the human from dry ringing clay, like pottery,**"
 - **Word magic:** ⭐⭐⭐ **THE HUMAN'S RECIPE — in sound:** ⭐ ***ṣalṣāl*** — ⭐ **tap a dried clay pot: *ṣal-ṣal* — it RINGS because it's HOLLOW.** ⭐ **That's what you're made of: clay that rings — empty until something is breathed into it.** ⭐ ***ka'l-fakhkhār*** — ⭐ **"like POTTERY" — shaped by a Maker's hand, then dried hard.**
@@ -200,7 +200,7 @@
 - **Why this exact word:** *mārij* — ⭐ **not just "fire" — the flickering, unsettled tip: a picture of the jinn's restless, hidden nature.**
 - 🧠 **Never forget:** ⭐⭐⭐ **HUMAN ← CLAY (v.14) · JINN ← FLAME (v.15) — the TWO of "*rabbikumā*."** ⭐⭐⭐ **Muslim: angels ← LIGHT, jinn ← *mārij* of fire, Ādam ← clay.** ⭐⭐ ***M-R-J*: *mārij* (flame) · *maraja* (seas) · *marjān* (coral).** ⭐ ***Janīn* = FOETUS, *jannah* = GARDEN, *junnah* = SHIELD — all "hidden."** ⭐ **Iblīs: "fire vs clay" (7:12).**
 
-**16. رَبُّ الْمَشْرِقَيْنِ وَرَبُّ الْمَغْرِبَيْنِ — *rabbu'l-mashriqayni wa rabbu'l-maghribayn*** · v.17
+**16. الْمَشْرِقَيْنِ / الْمَغْرِبَيْنِ — *al-mashriqayni / al-maghribayn*** · v.17
 - **Root feelings:** *mashriq* — ⭐ the "**RISING / shining**" family — *sharaqa* = (the sun) ROSE; ⭐ ***shurūq* = SUNRISE**; ⭐ ***mashriq* = the place of sunrise, the EAST**; ⭐ ***ishrāq* = radiance**; ⭐ ***al-Mashriq* = the Middle EAST / the Levant**. *maghrib* — ⭐ the "**SETTING / going away / strange**" family — *gharaba* = (the sun) SET, went away; ⭐ ***ghurūb* = SUNSET**; ⭐ ***maghrib* = the WEST — and the MAGHRIB prayer!**; ⭐ ***gharīb* = a STRANGER** (one who has gone far away from home); ⭐ ***al-Maghrib* = MOROCCO**.
 - **Here it means:** "**Lord of the two easts and Lord of the two wests.**"
 - **Word magic:** ⭐⭐⭐ **WHY "TWO" EASTS?** ⭐ **Watch the sunrise for a year: in midsummer it rises far to one side, in midwinter far to the other — the two EXTREME points (the solstices).** ⭐ **Between them the sun swings back and forth like a pendulum. Two easts, two wests — and He is Lord of the whole swing.** ⭐ **(The scholars: the summer east and the winter east.)**
@@ -210,7 +210,7 @@
 - **Why this exact word:** *mashriqayn* — ⭐ **the sun's yearly swing between two limits — a calendar written in the sky, and one more PAIR.**
 - 🧠 **Never forget:** ⭐⭐⭐ **TWO EASTS / TWO WESTS = the summer and winter extremes of sunrise and sunset.** ⭐⭐⭐ **ONE (73:9) · TWO (55:17) · MANY (70:40).** ⭐ ***Gharīb* = STRANGER (gone west, away); *shurūq* = SUNRISE.**
 
-**17. مَرَجَ الْبَحْرَيْنِ يَلْتَقِيَانِ — *maraja'l-baḥrayni yaltaqiyān*** · v.19
+**17. مَرَجَ / الْبَحْرَيْنِ / يَلْتَقِيَانِ — *maraja / al-baḥrayni / yaltaqiyān*** · v.19
 - **Root feelings:** *maraja* — ⭐ **He LET LOOSE, released (to flow freely and meet)** (the same root as *mārij*, v.15 — ⭐ ***marj* = a MEADOW where animals roam free**; ⭐ ***amrin marīj* = a CONFUSED, mixed-up state — Qāf 50:5**). *baḥrayn* — ⭐ **TWO SEAS** (⭐ ***baḥr* = sea**; ⭐ ***baḥḥār* = a SAILOR**; ⭐ ***al-Baḥrayn* = the country BAHRAIN — "the TWO SEAS"!**). *yaltaqiyān* — ⭐ the "**MEETING**" family — *laqiya* = to MEET; ⭐ ***liqāʾ* = a MEETING**; ⭐ ***multaqā* = a meeting point / a CONFERENCE**; ⭐ ***iltiqāʾ* = CONVERGENCE**.
 - **Here it means:** "**He let the two seas flow freely, meeting one another —**"
 - **Word magic:** ⭐⭐⭐ **TWO BODIES OF WATER — let loose, touching, yet (next verse) NOT MIXING.** ⭐ **Furqān 25:53 gives the details: *hādhā ʿadhbun furāt wa hādhā milḥun ujāj*** — ⭐ **"this one sweet and fresh, that one salty and bitter" — with a barrier between them.** ⭐ **Think of an ESTUARY: a river pours into the ocean, yet fresh and salt water keep their own character along a boundary.**
@@ -221,7 +221,7 @@
 - **Why this exact word:** *maraja* — ⭐ **freedom without chaos: released, meeting, yet each keeping its own nature.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***MARAJA'L-BAḤRAYN* = He LET LOOSE the two seas — they MEET.** ⭐⭐ **Furqān 25:53 — sweet & salty, a barrier between.** ⭐⭐ ***Marj* = MEADOW (let loose); *al-Baḥrayn* = BAHRAIN.** ⭐ ***Multaqā* = meeting point; Mūsā's *majmaʿ al-baḥrayn* (18:60).**
 
-**18. بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ — *baynahumā barzakhun lā yabghiyān*** · v.20
+**18. بَرْزَخٌ / لَّا يَبْغِيَانِ — *barzakhun / lā yabghiyān*** · v.20
 - **Root feelings:** *barzakh* — ⭐⭐⭐ **a BARRIER, an isthmus — something BETWEEN two things that keeps them apart** (⭐ **an ISTHMUS of land between two seas is a *barzakh***); ⭐ ***al-Barzakh* = the life BETWEEN death and resurrection**. *yabghiyān* — ⭐⭐ the "**SEEKING / overstepping**" family — *baghā* = to SEEK, to want; ⭐ ***ibtighāʾ* = SEEKING** (Layl 92:20 *ibtighāʾa wajhi rabbih*); ⭐ ***baghy* = TRANSGRESSION, aggression** (seeking MORE than your right); ⭐ ***bughāh* = REBELS**; ⭐ ***baghī* = a prostitute** (one who "seeks" unlawfully — Maryam 19:20).
 - **Here it means:** "**…between them is a barrier they do not overstep.**"
 - **Word magic:** ⭐⭐⭐ ***BARZAKH* — THE BARRIER YOU CAN'T SEE** — ⭐ **no wall of stone: the "wall" is in the water itself (differences in salt, density, temperature).** ⭐ **They touch — yet *lā yabghiyān*: neither "SEEKS MORE" than its own space.** ⭐ **The seas obey the balance that humans (v.8) are told not to break.**
@@ -231,7 +231,7 @@
 - **Why this exact word:** *barzakh* — ⭐ **one word that links an estuary to the grave: every "in-between" in creation is under His control.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***BARZAKH* = a BARRIER between — seas (25:53, 55:20) AND this life & the next (23:100).** ⭐⭐⭐ ***LĀ YABGHIYĀN* = they don't OVERSTEP (*baghy*).** ⭐⭐ **The seas keep the balance — the lesson of v.8.** ⭐ **ISTHMUS = *barzakh*.**
 
-**19. اللُّؤْلُؤُ وَالْمَرْجَانُ — *al-luʾluʾu wa'l-marjān*** · v.22
+**19. اللُّؤْلُؤُ / وَالْمَرْجَانُ — *al-luʾluʾu / wa'l-marjān*** · v.22
 - **Root feelings:** *luʾluʾ* — ⭐⭐ **PEARLS** (⭐ ***talaʾlaʾa* = to SHINE, to sparkle** — like a pearl catching the light); ⭐ ***Luʾluʾ*** — a name. *marjān* — ⭐⭐ **CORAL** (some early scholars: **small pearls**); ⭐ **modern Arabic *marjān* = CORAL**; ⭐ ***al-marjān* (the coral reef)**; ⭐ **filed under *m-r-j* in the Corpus — the letters of *mārij* (v.15) and *maraja* (v.19)!**
 - **Here it means:** "**From them both come out pearls and coral.**"
 - **Word magic:** ⭐⭐⭐ **FROM THE MEETING OF THE SEAS — JEWELS.** ⭐ **After the barrier (v.20), the treasure: pearls and coral — the jewellery of the sea.** ⭐ **Fāṭir 35:12 says the same about the two seas: *taʾkulūna laḥman ṭariyyan wa tastakhrijūna ḥilyatan talbasūnahā* — "from EACH you eat fresh meat and bring out ornaments you wear."**
@@ -267,7 +267,7 @@
 - **Why this exact word:** *fānin* — ⭐ **the single Quranic use of *f-n-y* — a word kept for the one fact that ends everything else.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***KULLU MAN ʿALAYHĀ FĀN* — everyone on earth is PASSING (participle = already on the way).** ⭐⭐ ***F-N-Y* — ONLY here in the Qurʾān.** ⭐⭐ **Followed by the refrain — mortality is a mercy.** ⭐ ***Fānin* — the *yāʾ* drops (*manqūṣ*).**
 
-**22. وَيَبْقَىٰ وَجْهُ رَبِّكَ — *wa yabqā wajhu rabbik*** · v.27
+**22. وَيَبْقَىٰ / وَجْهُ رَبِّكَ — *wa yabqā / wajhu rabbik*** · v.27
 - **Root feelings:** *yabqā* — ⭐⭐ the "**REMAINING**" family — *baqiya* = to REMAIN; ⭐ ***baqāʾ* = permanence, remaining**; ⭐ ***al-Bāqī* = the Everlasting**; ⭐ ***bāqiyāt* = lasting things** (⭐ ***al-bāqiyātu'ṣ-ṣāliḥāt* — the lasting good deeds, Kahf 18:46!); ⭐ ***al-Baqīʿ*** is a different root — careful!; ⭐ ***baqiyyah* = REMAINDER, leftovers**. *wajh* — ⭐⭐ the "**FACE / direction**" family — ⭐ ***wajh* = FACE**; ⭐ ***wijhah / jihah* = a DIRECTION** (where you FACE); ⭐ ***tawajjuh* = turning toward / orientation**; ⭐ ***wajīh* = a NOTABLE person** (a "face" in society!).
 - **Here it means:** "**…and there remains the Face of your Lord,**"
 - **Word magic:** ⭐⭐⭐ **FĀN (v.26) ↔ YABQĀ (v.27) — perishing vs remaining, back to back (*ṭibāq*).** ⭐ **Everyone on the earth → PASSES; the Face of your Lord → REMAINS.** ⭐ **Two verses, the whole of existence sorted.**
@@ -277,7 +277,7 @@
 - **Why this exact word:** *yabqā* — ⭐ **the answer to *fān*: what you attach yourself to decides whether you perish with it or remain with it.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***FĀN* (passes) ↔ *YABQĀ* (remains) — v.26/27.** ⭐⭐⭐ **Qaṣaṣ 28:88 *illā wajhah*; Layl 92:20 *ibtighāʾa wajhi rabbih*.** ⭐⭐ **The address turns SINGULAR: *rabbiKA* — you die alone.** ⭐ ***Al-bāqiyātu'ṣ-ṣāliḥāt* (18:46).**
 
-**23. ذُو الْجَلَالِ وَالْإِكْرَامِ — *dhu'l-jalāli wa'l-ikrām*** · v.27
+**23. ذُو الْجَلَالِ / وَالْإِكْرَامِ — *dhu'l-jalāli / wa'l-ikrām*** · v.27
 - **Root feelings:** *jalāl* — ⭐⭐⭐ the "**GREATNESS / majesty**" family — *jalla* = to be GREAT, sublime; ⭐ ***jalāl* = MAJESTY** (the greatness that makes you stand back in awe); ⭐ ***jalīl* = great, exalted**; ⭐ ***jalālah* = "His Majesty"**; ⭐ ***ijlāl* = reverence**. *ikrām* — ⭐⭐⭐ the "**GENEROSITY / honour**" family — *karuma* = to be noble, generous; ⭐ ***karam* = GENEROSITY**; ⭐ ***karīm* = noble, generous**; ⭐ ***ikrām* = HONOURING someone, treating them generously** (Form IV — actively giving honour); ⭐ ***takrīm* = an honour / award ceremony**; ⭐ ***al-Akram* — ʿAlaq 96:3 *wa rabbuka'l-akram*!**
 - **Here it means:** "**…Possessor of Majesty and Honour.**"
 - **Word magic:** ⭐⭐⭐ **TWO SIDES OF ONE LORD — AWE + GENEROSITY:** ⭐ ***al-JALĀL*** — **the majesty that makes everything else small (it fits after "everyone perishes")** ⭐ **+ *al-IKRĀM*** — **the generosity that HONOURS His creatures (it fits a surah of 31 favours).** ⭐ **Greatness that doesn't crush, but honours.**
@@ -327,7 +327,7 @@
 - **Why this exact word:** *thaqalān* — ⭐ **not "jinn and humans" but "the HEAVY two" — reminding them that weight means accountability.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***ATH-THAQALĀN* = the TWO WEIGHTY ONES = jinn + humans (the "you two" of the refrain).** ⭐⭐ **Weighty = what the earth carries (99:2) + the heavy trust.** ⭐⭐ **Ḥadīth: "two weighty things" (Muslim).** ⭐⭐ **⚠️ *أَيُّهَ* written without alif — only 3 places (24:31, 43:49, 55:31).** ⭐ ***Mithqāla dharrah* (99:7).**
 
-**28. يَا مَعْشَرَ الْجِنِّ وَالْإِنسِ — *yā maʿshara'l-jinni wa'l-ins*** · v.33
+**28. مَعْشَرَ / الْجِنِّ / وَالْإِنسِ — *maʿshara / al-jinni / wa'l-ins*** · v.33
 - **Root feelings:** *maʿshar* — ⭐⭐ the "**TEN / close company**" family — ⭐ ***ʿashrah* = TEN**; ⭐ ***ʿashīrah* = a CLAN, your close kin** (Mujādilah 58:22 *aw ʿashīratahum*!); ⭐ ***maʿshar* = a COMPANY, a whole group/community**; ⭐ ***muʿāsharah* = living together, companionship** (⭐ ***wa ʿāshirūhunna bi'l-maʿrūf*** — Nisāʾ 4:19); ⭐ ***ʿashīr* = a companion / spouse**. *jinn* — ⭐ the hidden beings (see v.15). *ins* — ⭐ **humankind** (the "friendly, visible" ones — opposite of the hidden jinn).
 - **Here it means:** "**O company of jinn and humankind,**"
 - **Word magic:** ⭐⭐⭐ **THE OFFICIAL SUMMONS** — ⭐ ***yā MAʿSHARA'l-jinni wa'l-ins*** — ⭐ **the voice of a court calling a whole assembly by name.** ⭐ **Anʿām 6:130 uses the same call on the Day: *yā maʿshara'l-jinni wa'l-insi a-lam yaʾtikum rusulun minkum?***.
@@ -337,7 +337,7 @@
 - **Why this exact word:** *maʿshar* — ⭐ **a "close company" — both kinds addressed as one community, sharing one test and one summons.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***YĀ MAʿSHARA'L-JINNI WA'L-INS* — the court's summons (also 6:130).** ⭐⭐⭐ **JINN first here (escaping the sky = their field) vs HUMANS first in 17:88 (language = our field).** ⭐ ***ʿAshrah* = TEN, *ʿashīrah* = CLAN (58:22).**
 
-**29. أَن تَنفُذُوا مِنْ أَقْطَارِ السَّمَاوَاتِ وَالْأَرْضِ — *an tanfudhū min aqṭāri's-samāwāti wa'l-arḍ*** · v.33
+**29. تَنفُذُوا / أَقْطَارِ — *tanfudhū / aqṭāri*** · v.33
 - **Root feelings:** *tanfudhū* — ⭐⭐⭐ the "**PIERCING THROUGH**" family — *nafadha* = to PASS THROUGH, to penetrate and come out the other side; ⭐ ***nāfidhah* = a WINDOW** (light passes through!); ⭐ ***manfadh* = an OUTLET / exit / port of entry**; ⭐ ***nufūdh* = INFLUENCE** (power that gets through); ⭐ ***tanfīdh* = EXECUTION / implementing** (carrying a plan through); ⭐ ***nāfidh* = in FORCE / effective**. *aqṭār* — ⭐⭐ the "**SIDE / edge / diameter**" family — ⭐ ***quṭr* = a REGION, a side — and the DIAMETER of a circle** (⭐ ***quṭr al-ḥadaqah* = PUPIL DIAMETER** — clinical!); ⭐ ***aqṭār* = regions, outer edges**; ⭐ ***qiṭār* = a TRAIN** (originally a line of camels, edge to edge!); ⭐ ***qaṭr* = DRIPPING**.
 - **Here it means:** "**…if you are able to pass beyond the regions of the heavens and the earth, then pass!**"
 - **Word magic:** ⭐⭐⭐ **THE CHALLENGE — "ESCAPE, IF YOU CAN!"** ⭐ ***in istaṭaʿtum an TANFUDHŪ … fa'NFUDHŪ*** — ⭐ **"if you can PIERCE THROUGH the edges of the heavens and the earth — then go ahead, PIERCE THROUGH!"** ⭐ **A command that is really a dare (*amr* of *taʿjīz* — to show inability).** ⭐ **There is no "outside" of His kingdom to escape to.**
@@ -388,7 +388,7 @@
 - **Why this exact word:** *inshaqqa* — ⭐ **the most physical word for the end of the roof: a CRACK running across it.**
 - 🧠 **Never forget:** ⭐⭐⭐ **RAISED (v.7) → SPLIT (v.37): the same sky.** ⭐⭐⭐ ***INSHAQQAT* — Inshiqāq 84:1 · Ḥāqqah 69:16 (and *infaṭarat* 82:1, *futiḥat* 78:19, *furijat* 77:9).** ⭐ **Form VII = it happens TO it.** ⭐ ***Shaqīqah* = MIGRAINE; *mashaqqah* = HARDSHIP.**
 
-**34. فَكَانَتْ وَرْدَةً كَالدِّهَانِ — *fa-kānat wardatan ka'd-dihān*** · v.37
+**34. وَرْدَةً / كَالدِّهَانِ — *wardatan / ka'd-dihān*** · v.37
 - **Root feelings:** *wardah* — ⭐⭐ **a ROSE** — ⭐ **RED, rose-coloured** (⭐ ***ward* = roses**; ⭐ ***wardī* = PINK / rosy**; ⭐ ***māʾ al-ward* = ROSEWATER**); ⭐ **only here in the Qurʾān.** *dihān* — ⭐⭐⭐ the "**OIL / grease / slippery**" family — *dahana* = to oil, anoint; ⭐ ***duhn* = OIL, grease** (⭐ **Muʾminūn 23:20 — the olive tree *tanbutu bi'd-DUHN***); ⭐ ***dihān* = melted OIL / the dregs of oil — or RED LEATHER** (classical meanings); ⭐ ***dihān* (modern) = PAINT**!; ⭐ ***mudāhanah / idhān* = being "OILY" with someone = FLATTERY, COMPROMISE** (⭐ **Qalam 68:9 — *waddū law tudhinu fa-yudhinūn* — "they wish you would COMPROMISE so they'd compromise"!**; ⭐ **Wāqiʿah 56:81 — *a-fa-bi-hādha'l-ḥadīthi antum MUDHINŪN?* — "is it THIS message you take so lightly?"**).
 - **Here it means:** "**…and becomes rose-red, like melted oil (or red leather).**"
 - **Word magic:** ⭐⭐⭐ **THE SKY CHANGES COLOUR** — ⭐ ***wardatan*** — **RED like a ROSE** ⭐ + ⭐ ***ka'd-dihān*** — **runny and shimmering like melted OIL** (or deep red like tanned leather). ⭐ **The blue dome you knew becomes a molten, red, glistening liquid.** ⭐ **A rose — the most beautiful flower — used for the most terrifying colour.**
@@ -398,7 +398,7 @@
 - **Why this exact word:** *wardah + dihān* — ⭐ **two everyday things — a rose and oil — combined into a sight no one has seen.**
 - 🧠 **Never forget:** ⭐⭐⭐ **SKY → ROSE-RED (*wardah*) + like melted OIL (*dihān*).** ⭐⭐ **Maʿārij 70:8 *ka'l-muhl* — the sky melting.** ⭐⭐⭐ ***D-H-N*: OIL → "oily" = COMPROMISE (68:9 *tudhinu*, 56:81 *mudhinūn*).** ⭐ ***Ward* = ROSES; *dihān* = PAINT (modern).**
 
-**35. لَّا يُسْأَلُ عَن ذَنبِهِ إِنسٌ وَلَا جَانٌّ — *lā yusʾalu ʿan dhanbihī insun wa lā jānn*** · v.39
+**35. لَّا يُسْأَلُ / عَن ذَنبِهِ — *lā yusʾalu / ʿan dhanbihī*** · v.39
 - **Root feelings:** *yusʾalu* — ⭐ **is ASKED** (passive of *saʾala* — see v.29). *dhanb* — ⭐⭐ the "**TAIL / consequence**" family — *dhanab* = a TAIL; ⭐ ***dhanb* = a SIN** (a "tail" that follows you — its consequence trails behind!); ⭐ ***dhunūb* = sins**; ⭐ ***mudhnib* = a sinner**; ⭐ ***dhanūb* = a full BUCKET** (Dhāriyāt 51:59 — a "share"!). *jānn* — ⭐ **the jinn** (see v.15).
 - **Here it means:** "**On that Day no human or jinn will be asked about his sin.**"
 - **Word magic:** ⭐⭐⭐ **"NOT ASKED" — WHY?** ⭐ **Because they don't NEED to be — the next verse: *yuʿrafu'l-mujrimūna bi-sīmāhum* — "the criminals are KNOWN by their MARKS."** ⭐ **Their sins are written on their faces — no interview needed.**
@@ -419,7 +419,7 @@
 - **Why this exact word:** *sīmā* — ⭐ **a brand you can't hide: the inner life finally shows on the outside.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***YUʿRAFU … BI-SĪMĀHUM* = RECOGNISED by their MARKS — no need to ask (v.39).** ⭐⭐⭐ ***SĪMĀ* both sides: believers' mark of *sujūd* (48:29); the dignified poor *taʿrifuhum bi-sīmāhum* (2:273).** ⭐⭐ ***Musawwamah* = BRANDED (3:14).** ⭐ ***Jirm* = BODY; *ajrām samāwiyyah* = HEAVENLY BODIES.**
 
-**37. فَيُؤْخَذُ بِالنَّوَاصِي وَالْأَقْدَامِ — *fa-yuʾkhadhu bi'n-nawāṣī wa'l-aqdām*** · v.41
+**37. فَيُؤْخَذُ / بِالنَّوَاصِي / وَالْأَقْدَامِ — *fa-yuʾkhadhu / bi'n-nawāṣī / wa'l-aqdām*** · v.41
 - **Root feelings:** *yuʾkhadhu* — ⭐ **is SEIZED, TAKEN** (*akhadha* = to take; ⭐ ***akhdh* = seizing**; ⭐ ***muʾākhadhah* = taking to task / blame**). *nawāṣī* — ⭐⭐⭐ **FORELOCKS** — plural of ⭐ ***nāṣiyah* = the FORELOCK / the FRONT of the head**; ⭐ **the plural *nawāṣī* appears ONLY here.** *aqdām* — ⭐ the "**FOOT / going before**" family — *qadam* = FOOT; ⭐ ***qadima* = to ARRIVE**; ⭐ ***taqaddum* = PROGRESS**; ⭐ ***qadīm* = OLD** (came before); ⭐ ***muqaddimah* = an INTRODUCTION**; ⭐ ***aqdām* = feet** (⭐ **Muḥammad 47:7 — *yuthabbit aqdāmakum* — He makes your FEET firm**).
 - **Here it means:** "**…and seized by the forelocks and the feet.**"
 - **Word magic:** ⭐⭐⭐ **HEAD AND FEET — the whole body, both ends** — ⭐ **dragged by the forelock AND the feet; the scholars: the forelock and the feet tied together, the body folded.** ⭐ **The proud head (*nāṣiyah*) that never bowed (v.6 — even the stars and trees bowed!) is now in someone else's grip.**
@@ -438,7 +438,7 @@
 - **Why this exact word:** *hādhihī* + present tense — ⭐ **the surah stops describing and POINTS — and catches the denier mid-denial.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***HĀDHIHĪ JAHANNAM* — "THIS is Hell" (pointing, right in front).** ⭐⭐⭐ ***YUKADHDHIBU* — PRESENT: still denying it while facing it.** ⭐⭐ **The refrain's verb (*tukadhdhibān*) — Mursalāt 77 *li'l-mukadhdhibīn*.**
 
-**39. يَطُوفُونَ بَيْنَهَا وَبَيْنَ حَمِيمٍ آنٍ — *yaṭūfūna baynahā wa bayna ḥamīmin ān*** · v.44
+**39. يَطُوفُونَ / حَمِيمٍ / آنٍ — *yaṭūfūna / ḥamīmin / ān*** · v.44
 - **Root feelings:** *yaṭūfūna* — ⭐⭐ the "**GOING AROUND**" family — *ṭāfa* = to GO ROUND, to circle; ⭐ ***ṭawāf* = circling the Kaʿbah**; ⭐ ***ṭāʾifah* = a GROUP** (that goes around together); ⭐ ***ṭūfān* = a FLOOD** (water that goes round everything!); ⭐ ***yaṭūfu ʿalayhim* = to go round SERVING them** (Wāqiʿah 56:17, Insān 76:19 — the youths in Paradise!). *ḥamīm* — ⭐⭐⭐ the "**HEAT / closeness**" family — *ḥamma* = to HEAT; ⭐ ***ḥamīm* = SCALDING WATER** — ⭐ **AND a CLOSE, warm FRIEND** (⭐ **Maʿārij 70:10 — *lā yasʾalu ḥamīmun ḥamīmā*!**; ⭐ **Fuṣṣilat 41:34 — *ka-annahū waliyyun ḥamīm***); ⭐ ***ḥammām* = a BATH** (hot water!); ⭐ ***ḥummā* = FEVER** (clinical!); ⭐ ***ḥamīmī* = intimate**. *ān* — ⭐⭐ the "**RIGHT TIME / reaching its peak**" family — *anā* = to REACH its time, its full point; ⭐ ***ānin* = BOILING to its very limit** (heated as far as heat can go); ⭐ ***ān* (modern) = the present MOMENT** (*al-ān* = NOW!); ⭐ ***ināh* = its RIPENESS / readiness** (⭐ **Aḥzāb 33:53 — *ghayra nāẓirīna INĀH* — "not waiting for the food to be READY"**).
 - **Here it means:** "**They will go round between it and scalding water at its peak heat.**"
 - **Word magic:** ⭐⭐⭐ ***YAṬŪFŪNA* — a TERRIBLE ṬAWĀF** — ⭐ **the same verb as circling the Kaʿbah — but here, circling back and forth between the fire and the boiling water, with no rest.** ⭐ **In Paradise, *yaṭūfu ʿalayhim* = servants go round TO them (56:17, 76:19); in Hell, THEY go round.**
@@ -452,7 +452,7 @@
 
 ## §6 — Two Gardens (v.46–61)
 
-**40. وَلِمَنْ خَافَ مَقَامَ رَبِّهِ جَنَّتَانِ — *wa li-man khāfa maqāma rabbihī jannatān*** · v.46
+**40. خَافَ / مَقَامَ رَبِّهِ / جَنَّتَانِ — *khāfa / maqāma rabbihī / jannatān*** · v.46
 - **Root feelings:** *khāfa* — ⭐ the "**FEAR**" family — *khawf* = FEAR (of what MIGHT happen); ⭐ ***makhāfah* = a fear / danger**; ⭐ ***takhwīf* = INTIMIDATION**. *maqām* — ⭐⭐⭐ the "**STANDING**" family — *qāma* = to STAND; ⭐ ***maqām* = a STANDING-PLACE, a station, a rank** (⭐ ***Maqām Ibrāhīm* — the standing-place of Ibrāhīm at the Kaʿbah!**); ⭐ ***iqāmah* = RESIDENCE / the second call to prayer**; ⭐ ***qiyāmah* = the Day of STANDING**. *jannatān* — ⭐⭐ **TWO GARDENS** (dual of *jannah* — ⭐ **a garden so thick with trees it HIDES the ground — same root as *jinn*, *janīn* (foetus) — v.15!**).
 - **Here it means:** "**But for whoever feared the standing before his Lord, there are two gardens.**"
 - **Word magic:** ⭐⭐⭐ **THE GREAT TURN — FROM FIRE TO GARDENS** — ⭐ **right after the boiling water (v.44), a door swings open: *wa li-man khāfa…*** ⭐ **The key to Paradise: one inner state — fearing the moment you will STAND before your Lord.**
@@ -490,7 +490,7 @@
 - **Why this exact word:** *zawjān* — ⭐ **the surah's signature word: doubling every gift.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***ZAWJĀN* = TWO KINDS of every fruit (familiar + new).** ⭐⭐⭐ **Dhāriyāt 51:49 — of EVERYTHING We made PAIRS — this surah is that verse made long.** ⭐ ***Zawāj* = MARRIAGE; *muzdawij* = DOUBLE.**
 
-**44. مُتَّكِئِينَ عَلَىٰ فُرُشٍ بَطَائِنُهَا مِنْ إِسْتَبْرَقٍ — *muttakiʾīna ʿalā furushin baṭāʾinuhā min istabraq*** · v.54
+**44. مُتَّكِئِينَ / فُرُشٍ / بَطَائِنُهَا / إِسْتَبْرَقٍ — *muttakiʾīna / furushin / baṭāʾinuhā / istabraq*** · v.54
 - **Root feelings:** *muttakiʾīn* — ⭐ the "**LEANING**" family — *takaʾa / ittakaʾa* = to RECLINE, lean; ⭐ ***muttakaʾ* = a CUSHION / a couch** (Yūsuf 12:31!); ⭐ ***ittikāl*** is a different root — careful!; ⭐ ***tukaʾah* = a walking STICK**. *furush* — ⭐⭐ the "**SPREADING**" family — *farasha* = to SPREAD out; ⭐ ***firāsh* = a BED / bedding**; ⭐ ***farsh* = FURNITURE / carpeting**; ⭐ ***farāsh* = MOTHS / butterflies** (spread out and scattered — ⭐ **Qāriʿah 101:4 *ka'l-farāshi'l-mabthūth*!**); ⭐ **Baqarah 2:22 — the earth as a *firāsh***. *baṭāʾin* — ⭐⭐⭐ the "**INSIDE / belly**" family — *baṭn* = BELLY; ⭐ ***biṭānah* = a LINING** (the inside of a garment) — **and an INNER CIRCLE of confidants** (Āl ʿImrān 3:118); ⭐ ***al-Bāṭin* — the HIDDEN (Ḥadīd 57:3)!**; ⭐ ***baṭṭāniyyah* = a BLANKET**. *istabraq* — ⭐⭐ **THICK SILK BROCADE** — ⭐ **a borrowed word (from Persian *stabr* = thick)** — ⭐ **4 times in the Qurʾān (Kahf 18:31, Dukhān 44:53, here, Insān 76:21).**
 - **Here it means:** "**Reclining on furnishings lined with rich brocade,**"
 - **Word magic:** ⭐⭐⭐ **IF THE LINING IS BROCADE — WHAT IS THE OUTSIDE?** ⭐ **The verse tells you only the INSIDE (*baṭāʾin*) of the furnishings is thick silk brocade.** ⭐ **Ibn Masʿūd (reported in Ibn Kathīr): "*You've been told about the LININGS — so what about the OUTER faces?!*"** ⭐ **The unsaid is greater than the said.**
@@ -600,7 +600,7 @@
 - **Why this exact word:** *khayrāt* before *ḥisān* — ⭐ **in one pair of words, a whole philosophy of marriage.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***KHAYRĀTUN ḤISĀN* = GOOD (character) then BEAUTIFUL (looks) — character first.** ⭐⭐⭐ **⚠️ *khayrāt* here = good WOMEN (*khayyirāt*), not good DEEDS (2:148).** ⭐⭐ ***Ḥ-S-N*: *iḥsān* (v.60) → *ḥisān* (v.70, 76).** ⭐ ***Khiyār* = CUCUMBER!**
 
-**55. حُورٌ مَّقْصُورَاتٌ فِي الْخِيَامِ — *ḥūrun maqṣūrātun fi'l-khiyām*** · v.72
+**55. حُورٌ / مَّقْصُورَاتٌ / فِي الْخِيَامِ — *ḥūrun / maqṣūrātun / fi'l-khiyām*** · v.72
 - **Root feelings:** *ḥūr* — ⭐⭐⭐ the "**INTENSE WHITE / contrast**" family — *ḥawira* = (the eye) had striking contrast; ⭐ ***ḥawar* = the intense WHITE of the eye around an intense BLACK iris**; ⭐ ***ḥūr* = women with such eyes** (sing. *ḥawrāʾ*); ⭐ ***ḥawāriyyūn* = the DISCIPLES of ʿĪsā** (the "pure-white" ones — Ṣaff 61:14!); ⭐ ***ḥuwwārā* = white flour / chalk**. *maqṣūrāt* — ⭐⭐ **KEPT, RESERVED, sheltered** (passive participle of *qaṣara* — v.56's *qāṣirāt* was active!). *khiyām* — ⭐⭐ **TENTS / PAVILIONS** (sing. ⭐ ***khaymah* = a TENT**; ⭐ ***mukhayyam* = a CAMP / camp-site** — ⭐ ***mukhayyam al-lājiʾīn* = a REFUGEE CAMP**); ⭐ **only here in the Qurʾān.**
 - **Here it means:** "**Companions with beautiful eyes, sheltered in pavilions.**"
 - **Word magic:** ⭐⭐⭐ ***ḤŪRUN* — eyes of striking contrast** — ⭐ **Wāqiʿah 56:22 — *wa ḤŪRUN ʿīn*; Dukhān 44:54 and Ṭūr 52:20 — *bi-ḤŪRIN ʿīn*** — ⭐ **the Qurʾān describes them by their EYES first — the window of the soul.** ⭐ **And Ṣaff 61:14 — *al-ḤAWĀRIYYŪN* — ʿĪsā's helpers: the same root of pure whiteness.**
@@ -610,7 +610,7 @@
 - **Why this exact word:** *khiyām* — ⭐ **a desert people's image of shelter and privacy — raised to pearl.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***ḤŪR* = eyes of intense WHITE & BLACK — 56:22, 44:54, 52:20.** ⭐⭐⭐ **⚠️ *MAQṢŪRĀT* (KEPT — passive) vs *QĀṢIRĀT* (RESTRAINING — active, v.56).** ⭐⭐ **TENT of one hollow PEARL, 60 miles (Bukhārī & Muslim).** ⭐ ***Ḥawāriyyūn* (61:14); *mukhayyam* = CAMP.**
 
-**56. مُتَّكِئِينَ عَلَىٰ رَفْرَفٍ خُضْرٍ — *muttakiʾīna ʿalā rafrafin khuḍr*** · v.76
+**56. رَفْرَفٍ / خُضْرٍ — *rafrafin / khuḍr*** · v.76
 - **Root feelings:** *rafraf* — ⭐⭐⭐ the "**FLUTTERING**" family — *rafrafa* = (a bird) FLAPPED its wings, hovered; ⭐ ***rafraf* = soft green CUSHIONS / spreads / drapes** (things that flutter and float); ⭐ ***rafrafa al-ʿalam* = the FLAG fluttered**; ⭐ ***rafraf* (modern) = a car's MUDGUARD / a SHELF**!; ⭐ **only here in the Qurʾān.** *khuḍr* — ⭐⭐ the "**GREEN**" family — ⭐ ***akhḍar* = GREEN** (plural *khuḍr*); ⭐ ***khuḍrah / khuḍār* = VEGETABLES, greens**; ⭐ ***mukhḍarrah* = turned GREEN** (Ḥajj 22:63); ⭐ ***al-Khiḍr* — "the GREEN one"** (the teacher of Mūsā).
 - **Here it means:** "**Reclining on green cushions…**"
 - **Word magic:** ⭐⭐⭐ ***RAFRAF* — the word FLUTTERS** — ⭐ ***raf-raf*** — ⭐ **a doubled sound like wings flapping (like *ṣalṣāl*, v.14 — the surah loves sound-words).** ⭐ **Soft, light, floating cushions — the scholars: green spreads, meadows, or soft drapes.**
@@ -631,7 +631,7 @@
 - **Why this exact word:** *ʿabqariyy* — ⭐ **the Arabs' own superlative for craft — the highest praise their language had.**
 - 🧠 **Never forget:** ⭐⭐⭐ ***ʿABQARIYY* = carpets of "jinn-valley" craft → modern *ʿabqarī* = GENIUS.** ⭐⭐ **The Prophet ﷺ of ʿUmar: "I never saw an *ʿabqariyy*…" (Bukhārī & Muslim).** ⭐ ***Ḥisān* again — *iḥsān* rewarded with *ḥisān*.** ⭐ **Only here.**
 
-**58. تَبَارَكَ اسْمُ رَبِّكَ — *tabāraka'smu rabbik*** · v.78
+**58. تَبَارَكَ / اسْمُ رَبِّكَ — *tabāraka / ismu rabbik*** · v.78
 - **Root feelings:** *tabāraka* — ⭐⭐⭐ the "**KNEELING / staying / blessing**" family — *baraka* = (a camel) KNELT down and STAYED put; ⭐ ***barakah* = BLESSING** (good that SETTLES and STAYS and grows); ⭐ ***birkah* = a POOL** (water that stays!); ⭐ ***mubārak* = BLESSED**; ⭐ ***tabāraka* (Form VI) = to be ABUNDANTLY blessed, full of blessing, exalted**; ⭐ ***mabrūk!* = congratulations!**. *ism* — ⭐ the "**NAME / high**" family — ⭐ ***ism* = a NAME** (from *sumuww* = HIGHNESS — a name RAISES a thing into view; ⭐ ***samāʾ* = SKY** — v.7!); ⭐ ***tasmiyah* = NAMING / saying *bismillāh***; ⭐ ***al-asmāʾ al-ḥusnā* = the most beautiful NAMES** (Ḥashr 59:24).
 - **Here it means:** "**Blessed is the Name of your Lord, Possessor of Majesty and Honour.**"
 - **Word magic:** ⭐⭐⭐ **THE SURAH ENDS WHERE IT BEGAN — WITH A NAME.** ⭐ **v.1 — *AR-RAḤMĀN* (a Name, standing alone)** ⭐ → ⭐ **v.78 — *tabāraka'SMU rabbik* (blessed is the NAME).** ⭐ **In between: 76 verses showing why that Name deserves every blessing.**
