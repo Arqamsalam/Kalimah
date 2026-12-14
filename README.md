@@ -190,8 +190,9 @@ its bāb, and an English gloss. Each row was written out in full and the verbal
 forms cross-checked against an independent conjugator — except the eight added
 with An-Nabaʾ and ʿAbasa (fataḥa, dhāqa, takallama, taṣaddā, amāta, aqbara,
 ansharah, shaqqa), which were written by hand and are worth a second look.
-The seven surahs added last (56–61 and 64) bring 112 verbs that have no row yet
-(among them anfaqa, anshaʾa, tawakkala, ḥalafa, ayyada, istaḥwadha); their words
+The eight surahs added last (55–61 and 64) bring 119 verbs that have no row yet
+(among them anfaqa, anshaʾa, tawakkala, ḥalafa, ayyada, istaḥwadha, tabāraka,
+intaṣara); their words
 show everything but the table until rows are added.
 `build_sarf.py` turns it into `data/sarf.js`, which the site loads; a verb with
 no row simply shows no table.
