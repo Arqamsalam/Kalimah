@@ -410,7 +410,12 @@ def english_words(surahs):
         for phrase in set().union(s.get("italic", set()), *(w.get("italic", set()) for w in s["words"])):
             if " " not in phrase:
                 ital[phrase.lower()] += 1
-    return {w for w, n in total.items() if w.isascii() and n >= 4 and ital[w] * 6 < n}
+    # "min" (مِنْ) is in nearly every quoted verse, so multi-word quotes push its
+    # count past the line; it is never English in these notes
+    return {w for w, n in total.items() if w.isascii() and n >= 4 and ital[w] * 6 < n
+            and w not in ARABIC_ONLY}
+
+ARABIC_ONLY = {"min"}
 
 def main():
     by_num, problems = {}, []
