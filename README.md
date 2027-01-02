@@ -18,12 +18,13 @@ else on the site, it says where. A verb's card also carries its full **ṣarf
 prohibition, place/time and instrument — with the form you tapped marked
 "this word".
 
-Currently **59 surahs, 1,651 words, 1,478 verses, 9,114 words of Qur'an text** —
-every surah from Al-Ḥāqqah (69) to An-Nās (114), plus Qāf (50), Adh-Dhāriyāt (51),
+Currently **61 surahs, 1,739 words, 1,525 verses, 10,021 words of Qur'an text** —
+every surah from Al-Ḥāqqah (69) to An-Nās (114), plus Al-Fatḥ (48),
+Al-Ḥujurāt (49), Qāf (50), Adh-Dhāriyāt (51),
 Aṭ-Ṭūr (52), An-Najm (53),
 Al-Qamar (54), Ar-Raḥmān (55), Al-Wāqiʿah (56),
 Al-Ḥadīd (57), Al-Mujādilah (58), Al-Ḥashr (59), Al-Mumtaḥanah (60), Aṣ-Ṣaff (61) and
-At-Taghābun (64). Qāf and Adh-Dhāriyāt are the newest; a new surah's Qur'an text and grammar are
+At-Taghābun (64). Al-Fatḥ and Al-Ḥujurāt are the newest; a new surah's Qur'an text and grammar are
 fetched by the publish workflow the first time it runs with it.
 The home screen lists each surah under the juz it begins in, so a guide from any
 part of the Qur'an finds its own place.
@@ -192,9 +193,10 @@ its bāb, and an English gloss. Each row was written out in full and the verbal
 forms cross-checked against an independent conjugator — except the eight added
 with An-Nabaʾ and ʿAbasa (fataḥa, dhāqa, takallama, taṣaddā, amāta, aqbara,
 ansharah, shaqqa), which were written by hand and are worth a second look.
-The thirteen surahs added last (50–61 and 64) bring 170 verbs that have no row yet
+The fifteen surahs added last (48–61 and 64) bring 208 verbs that have no row yet
 (among them anfaqa, anshaʾa, tawakkala, ḥalafa, ayyada, istaḥwadha, tabāraka,
-intaṣara, ḍaḥika, bakā, iṣṭabara, rāgha, awjasa, istaʿjala); their words
+intaṣara, ḍaḥika, bakā, iṣṭabara, rāgha, awjasa, istaʿjala, bāyaʿa, aṣlaḥa,
+tajassasa); their words
 show everything but the table until rows are added.
 `build_sarf.py` turns it into `data/sarf.js`, which the site loads; a verb with
 no row simply shows no table.
